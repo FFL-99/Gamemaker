@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Aplicar_status",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Aplicar_status",
+  "parent":{
+    "name":"Ataque_Inimigo",
+    "path":"folders/Scripts/Ataque_Inimigo.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

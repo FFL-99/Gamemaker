@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Carregar",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Carregar",
+  "parent":{
+    "name":"Sistema_Save",
+    "path":"folders/Scripts/Sistema_Save.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

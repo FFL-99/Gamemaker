@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Ataque_Boss",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Ataque_Boss",
+  "parent":{
+    "name":"Ataque_Inimigo",
+    "path":"folders/Scripts/Ataque_Inimigo.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

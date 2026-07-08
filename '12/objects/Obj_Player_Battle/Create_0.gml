@@ -1,0 +1,11 @@
+Player_Dano = 0;
+Attack = 0;
+Ataque_feito = false;
+Parar = 0;
+Cura = 0;
+fuga = 0;
+Item = 0;
+Item_Ataque = 0;
+player_state = 0;
+battle_state = 0;
+attack_done = false;

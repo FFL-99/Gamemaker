@@ -1,0 +1,1 @@
+troca_arma = 1;

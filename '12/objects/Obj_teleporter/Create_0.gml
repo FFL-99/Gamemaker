@@ -1,0 +1,1 @@
+teleporte_id = 0;

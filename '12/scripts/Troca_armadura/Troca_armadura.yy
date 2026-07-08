@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Troca_armadura",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Troca_armadura",
+  "parent":{
+    "name":"Itens",
+    "path":"folders/Scripts/Itens.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

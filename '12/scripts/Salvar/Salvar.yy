@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Salvar",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Salvar",
+  "parent":{
+    "name":"Sistema_Save",
+    "path":"folders/Scripts/Sistema_Save.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
